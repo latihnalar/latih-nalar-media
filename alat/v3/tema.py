@@ -35,3 +35,27 @@ body{{background:{BG};color:{INK};font-family:{SANS};position:relative;overflow:
 .tag.bad{{background:{CORAL};color:{BG}}} .tag.ok{{background:{LIME};color:{BG}}}
 .cta{{display:inline-flex;align-items:center;gap:18px;background:{LIME};color:{BG};font:800 40px/1 {SANS};padding:30px 42px;border-radius:999px}}
 """
+
+# --- Uji kontras (Panduan v3, aturan C) ---
+def _lum(h):
+    c = [int(h.lstrip('#')[i:i+2], 16) / 255 for i in (0, 2, 4)]
+    c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+def rasio(a, b):
+    """Rasio kontras WCAG antara dua warna hex."""
+    x, y = sorted([_lum(a), _lum(b)], reverse=True)
+    return (x + 0.05) / (y + 0.05)
+
+def cek_palet(pasangan=None):
+    """Tolak palet bila teks isi < 4.5:1 atau judul/aksen < 3:1."""
+    pasangan = pasangan or [
+        ("teks di latar", INK, BG, 4.5), ("teks sekunder di latar", MUTED, BG, 4.5),
+        ("teks sekunder di kartu", MUTED, BG2, 4.5), ("lime di latar", LIME, BG, 3.0),
+        ("koral di kartu", CORAL, BG2, 3.0), ("latar di tombol lime", BG, LIME, 4.5),
+    ]
+    gagal = [(n, round(rasio(a, b), 2)) for n, a, b, m in pasangan if rasio(a, b) < m]
+    assert not gagal, f"Kontras kurang: {gagal}"
+    return True
+
+cek_palet()
