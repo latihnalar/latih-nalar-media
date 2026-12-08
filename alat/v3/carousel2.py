@@ -37,7 +37,7 @@ AMBANG = dict(id="c4-ambang", kick="SKD <b>· Ambang batas</b>", slides=[
 <div class='p' style='margin-top:28px'>Benar bernilai 5, salah 0. Ambang 65 berarti minimal <b>13 dari 30</b> soal.</div>""",
  f"""<div class='badge'>TIU · 35 SOAL</div><div class='score'>16</div><div class='h' style='margin-top:20px'>jawaban benar = <span class='l'>80</span></div>
 <div class='p' style='margin-top:28px'>Ambang 80 berarti minimal <b>16 dari 35</b> soal. Sisanya bisa jadi tabungan nilai total.</div>""",
- f"""<div class='badge'>TKP · 45 SOAL</div><div class='score'>3,7</div><div class='h' style='margin-top:20px'>rata-rata per soal = <span class='l'>166</span></div>
+ f"""<div class='badge'>TKP · 45 SOAL</div><div class='score'>3,7</div><div class='h' style='margin-top:20px'>poin rata-rata per soal untuk <span class='l'>166</span></div>
 <div class='p' style='margin-top:28px'>Tiap opsi bernilai 1–5, nilai maksimal 225. Ambang 166 berarti rata-rata sekitar <b>3,7 per soal</b>.</div>""",
  """<div class='badge'>CEK CEPAT</div><div class='h' style='margin-top:36px'>Lolos ambang <span class='c'>belum tentu</span> lolos SKD.</div>
 <div class='p' style='margin-top:36px'>Ketiga ambang wajib terpenuhi sekaligus, lalu peserta diurutkan dari <b>nilai total</b>. Kejar nilai setinggi mungkin, bukan sekadar lewat ambang.</div>""",
@@ -71,14 +71,17 @@ SILA = dict(id="c6-sila", kick="TWK <b>· Pancasila</b>", slides=[
 
 async def main():
     os.makedirs(OUT, exist_ok=True)
-    w, h, *_ = SIZES["ig"]
     async with async_playwright() as pw:
-        br = await pw.chromium.launch(); pg = await br.new_page(viewport={"width": w, "height": h})
-        for c in (RENCANA, AMBANG, DERET, SILA):
-            n = len(c["slides"])
-            for i, body in enumerate(c["slides"], 1):
-                await pg.set_content(page(body, c["kick"], i, n, "ig")); await pg.wait_for_timeout(120)
-                await pg.screenshot(path=f"{OUT}/{c['id']}-ig-{i:02d}.jpg", type="jpeg", quality=93)
+        br = await pw.chromium.launch()
+        for size in sys.argv[1:] or ["ig"]:
+            w, h, *_ = SIZES[size]
+            pg = await br.new_page(viewport={"width": w, "height": h})
+            for c in (RENCANA, AMBANG, DERET, SILA):
+                n = len(c["slides"])
+                for i, body in enumerate(c["slides"], 1):
+                    await pg.set_content(page(body, c["kick"], i, n, size)); await pg.wait_for_timeout(120)
+                    await pg.screenshot(path=f"{OUT}/{c['id']}-{size}-{i:02d}.jpg", type="jpeg", quality=93)
+            await pg.close()
         await br.close()
 
 if __name__ == "__main__":

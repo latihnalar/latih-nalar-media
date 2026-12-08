@@ -23,7 +23,7 @@ CSS = BASE + f"""
 .swipe{{margin-top:56px;font:700 30px/1 {MONO};color:{LIME}}}
 .score{{font:800 240px/0.9 {SANS};color:{LIME};letter-spacing:-8px}} .score.c{{color:{CORAL}}} .score.m{{color:{MUTED}}}
 .kw{{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}} .kw span{{font:700 28px/1 {MONO};padding:14px 18px;border-radius:10px;background:{BG2};color:{INK}}}
-.tt .h{{font-size:104px}} .tt .h.xl{{font-size:120px}} .tt .formula{{font-size:58px}} .tt .ex{{font-size:42px}} .tt .p{{font-size:44px}} .tt .ft .p{{font-size:28px}} .tt .score{{font-size:300px}} .tt .kw span{{font-size:32px}} .tt .badge{{font-size:34px}}
+.tt .h{{font-size:104px}} .tt .h.xl{{font-size:120px}} .tt .formula{{font-size:50px}} .tt .swipe{{display:none}} .tt .ex{{font-size:42px}} .tt .p{{font-size:44px}} .tt .ft .p{{font-size:28px}} .tt .score{{font-size:300px}} .tt .kw span{{font-size:32px}} .tt .badge{{font-size:34px}}
 .disc{{font:500 22px/1.4 {MONO};color:{MUTED};margin-top:40px}}
 """
 
