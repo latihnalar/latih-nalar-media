@@ -1,6 +1,6 @@
 # Panduan Desain @latih_nalar — dokumen hidup
 
-Versi saat ini: **v3** (8 Des 2026, menunggu persetujuan pemilik). Setiap konten baru mengikuti versi terbaru.
+Versi saat ini: **v3** (8 Des 2026, disetujui pemilik 9 Des 2026). Setiap konten baru mengikuti versi terbaru.
 Fokus belajar: **teori warna** (palet, rasio, kontras, harmoni) — prinsip desain lain menyusul.
 
 ## A. Identitas utama: "nalar_" (dipakai di hampir semua konten)
@@ -44,7 +44,7 @@ Boleh untuk seri/tema khusus supaya feed tidak monoton. Syarat agar tetap dikena
 4. **Anatomi carousel.** Slide 1 hook; satu poin per slide; slide terakhir CTA; footer di semua slide.
 
 ## Riwayat kalibrasi
-- **v2 → v3 (8 Des 2026).** Sumber: Contrast (SbbIIEkdN_E), Kontras & Keterbacaan (mPumOauoIkE), Font Pairing (ocH_EgFssm8). Alasan: uji saturasi-nol menunjukkan teks aksen TIU/TKP di atas krem hampir tak terbaca. Perubahan: stabilo untuk kata kunci, angka besar navy + garis aksen, uji abu-abu & rasio kontras otomatis, maksimal 2 font (display + sans aman). Keputusan pemilik: identitas utama = "nalar_" hijau tua + lime (lolos semua uji kontras); krem + navy jadi palet alternatif "Kertas"; fokus belajar dialihkan ke teori warna.
+- **v2 → v3 (8 Des 2026).** Sumber: Contrast (SbbIIEkdN_E), Kontras & Keterbacaan (mPumOauoIkE), Font Pairing (ocH_EgFssm8). Alasan: uji saturasi-nol menunjukkan teks aksen TIU/TKP di atas krem hampir tak terbaca. Perubahan: stabilo untuk kata kunci, angka besar navy + garis aksen, uji abu-abu & rasio kontras otomatis, maksimal 2 font (display + sans aman). Keputusan pemilik: identitas utama = "nalar_" hijau tua + lime (lolos semua uji kontras); krem + navy jadi palet alternatif "Kertas"; fokus belajar dialihkan ke teori warna. Disetujui pemilik pada 9 Des 2026.
 - **v1 → v2 (6 Des 2026).** Sumber: 9 video Felicya Loe (DKV From Zero). Blob gradasi dihapus, font Anton + Inter, 60-30-10, margin seragam, rule of thirds, header/footer tetap.
 
 ## Sumber yang sudah dipelajari (YouTube @felicyaloeID)
