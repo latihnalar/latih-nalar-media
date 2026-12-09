@@ -1,0 +1,12 @@
+{
+ "id": "uji-03-hutang",
+ "kick": "EKONOMI <b>· Pribadi</b>",
+ "slides": [
+  "<div class='h xl'>Utangnya sama. <span class='l'>Nasibnya beda.</span></div><div class='p' style='margin-top:40px'>Raka dan Nadia sama-sama berutang <b>Rp10 juta</b>. Setahun kemudian, satu terjepit, satu tumbuh.</div><div class='swipe'>GESER →</div>",
+  "<div class='badge'>RAKA</div><div class='h' style='margin-top:30px'>Cicil HP <span class='c'>Rp10 juta.</span></div><div class='p' style='margin-top:28px'>Cicilan <b>Rp500 ribu</b> sebulan terasa ringan. Tapi HP-nya tidak menghasilkan apa pun, dan nilainya turun sejak dibawa pulang.</div>",
+  "<div class='badge'>NADIA</div><div class='h' style='margin-top:30px'>Cicil oven <span class='l'>Rp10 juta.</span></div><div class='p' style='margin-top:28px'>Oven dipakai untuk <b>jualan kue</b>. Uang dari pembeli dipakai membayar cicilannya.</div>",
+  "<div class='badge'>BEDANYA</div><div class='h' style='margin-top:30px'>Siapa yang <span class='l'>membayar cicilannya?</span></div><div class='p' style='margin-top:28px'>Cicilan Nadia dibayar <b>pembelinya</b>. Cicilan Raka dibayar <b>gajinya sendiri</b>, bulan demi bulan.</div>",
+  "<div class='badge'>TES SEBELUM BERUTANG</div><div class='h' style='margin-top:30px'>Apakah barang ini <span class='l'>membayar cicilannya sendiri?</span></div><div class='p' style='margin-top:28px'>Kalau jawabannya tidak, anggap cicilan itu sebagai <b>potongan gajimu</b> selama tenornya, lalu putuskan apakah masih sepadan.</div>",
+  "<div class='h'>Simpan, lalu <span class='l'>kirim ke teman</span> yang lagi mau nyicil.</div><div class='p' style='margin-top:36px'>Ikuti @latih_nalar untuk konsep ekonomi, AI, dan buku yang kepakai di hidup sehari-hari.</div><div class='disc'>Konten edukasi, bukan nasihat keuangan pribadi.</div>"
+ ]
+}
