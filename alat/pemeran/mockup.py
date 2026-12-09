@@ -86,12 +86,58 @@ T = [
       depan=f'<path d="M-66,-60 h52 q4,22 -20,26 q-26,0 -32,-26z M14,-60 h52 q-2,24 -26,26 q-24,0 -26,-26z M-14,-56 h28" fill="#20202A" stroke="{OL}" stroke-width="3"/>',
       bajuX=f'<path d="M-22,104 L-30,262 M22,104 L30,262" stroke="#4A32A8" stroke-width="8"/><path d="M-20,106 L20,106 L24,262 L-24,262z" fill="#fff" stroke="{OL}" stroke-width="3"/>'),
 ]
+
+LIME, SCR = "#B6F23E", "#0F2A22"
+def robot(ex):
+    if ex == "senang":
+        face = f'<path d="M-44,-14 q14,-18 28,0 M16,-14 q14,-18 28,0" stroke="{LIME}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M-22,14 q22,24 44,0" stroke="{LIME}" stroke-width="8" fill="none" stroke-linecap="round"/>'
+        arms = '<path d="M-70,110 q-40,-10 -50,-60" /><path d="M70,110 q40,-10 50,-60"/>'
+        extra = f'<path d="M92,-92 l6,-16 l6,16 l16,6 l-16,6 l-6,16 l-6,-16 l-16,-6z" fill="{LIME}"/>'
+    elif ex == "kaget":
+        face = f'<circle cx="-30" cy="-10" r="16" fill="none" stroke="{LIME}" stroke-width="8"/><circle cx="30" cy="-10" r="16" fill="none" stroke="{LIME}" stroke-width="8"/><rect x="-10" y="18" width="20" height="20" rx="6" fill="{LIME}"/>'
+        arms = '<path d="M-70,110 q-50,-20 -40,-80"/><path d="M70,110 q50,-20 40,-80"/>'
+        extra = f'<text x="84" y="-70" font-family="Inter Display" font-weight="800" font-size="64" fill="#FFD34D" stroke="{OL}" stroke-width="3">!</text>'
+    else:
+        face = f'<path d="M-46,-2 l30,-8 M16,-10 l30,8" stroke="{LIME}" stroke-width="8" stroke-linecap="round"/><path d="M-20,26 q20,-14 40,0" stroke="{LIME}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M-60,-36 h18 M50,30 h14 M-56,34 h10" stroke="#FF6B57" stroke-width="5"/>'
+        arms = '<path d="M-70,110 q-30,40 -20,90"/><path d="M70,110 q30,40 20,90"/>'
+        extra = f'<text x="80" y="-74" font-family="Inter Display" font-weight="800" font-size="56" fill="#7EC8F0" stroke="{OL}" stroke-width="3">?</text>'
+    arm_ol = arms.replace('<path ', f'<path stroke="{OL}" stroke-width="34" fill="none" stroke-linecap="round" ')
+    arm_in = arms.replace('<path ', f'<path stroke="#DDEFE3" stroke-width="24" fill="none" stroke-linecap="round" ')
+    return (f'<ellipse cx="0" cy="282" rx="70" ry="12" fill="rgba(0,0,0,.15)"/>'
+            f'<g transform="translate(0,-6)">{arm_ol}{arm_in}'
+            f'<path d="M-74,104 Q-80,236 0,250 Q80,236 74,104 Q0,84 -74,104z" fill="#DDEFE3" stroke="{OL}" stroke-width="5"/>'
+            f'<circle cx="0" cy="170" r="24" fill="{SCR}" stroke="{OL}" stroke-width="4"/><path d="M-10,170 l7,7 l14,-16" stroke="{LIME}" stroke-width="6" fill="none" stroke-linecap="round"/>'
+            f'<path d="M0,-86 v-34" stroke="{OL}" stroke-width="6"/><circle cx="0" cy="-126" r="13" fill="{LIME}" stroke="{OL}" stroke-width="5"/>'
+            f'<rect x="-100" y="-88" width="200" height="170" rx="56" fill="#DDEFE3" stroke="{OL}" stroke-width="5"/>'
+            f'<rect x="-78" y="-66" width="156" height="126" rx="38" fill="{SCR}"/>{face}'
+            f'<rect x="-112" y="-20" width="14" height="44" rx="7" fill="{LIME}" stroke="{OL}" stroke-width="4"/><rect x="98" y="-20" width="14" height="44" rx="7" fill="{LIME}" stroke="{OL}" stroke-width="4"/>'
+            f'{extra}</g>')
+
+T_AI = [
+ dict(nama="Nalo", peran="Asisten AI (maskot)", sifat="Robot asisten berlayar wajah. Mewakili tools AI secara umum, tanpa merek.", robot=True),
+ dict(nama="Bima", peran="Kreator & tech enthusiast, 25", sifat="Selalu coba tools baru. Pembawa resep AI: gabung tools, kerja jadi cepat.",
+      kulit="#E6B088", baju="#1F6F78",
+      rambut=f'<path d="M-92,-4 Q-104,-70 -60,-96 Q-30,-122 10,-110 Q60,-126 86,-86 Q104,-56 92,-4 Q84,-52 50,-58 Q20,-48 0,-62 Q-30,-46 -56,-60 Q-84,-50 -92,-4z" fill="#2D1E17" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>',
+      depan=f'<rect x="-62" y="-36" width="52" height="40" rx="10" fill="none" stroke="{OL}" stroke-width="6"/><rect x="10" y="-36" width="52" height="40" rx="10" fill="none" stroke="{OL}" stroke-width="6"/><path d="M-10,-18 h20" stroke="{OL}" stroke-width="6"/>',
+      bajuX=f'<path d="M-64,104 Q0,150 64,104 Q72,92 60,86 Q0,120 -60,86 Q-72,92 -64,104z" fill="#2B2B36" stroke="{OL}" stroke-width="4"/><circle cx="-62" cy="100" r="18" fill="#2B2B36" stroke="{OL}" stroke-width="4"/><circle cx="62" cy="100" r="18" fill="#2B2B36" stroke="{OL}" stroke-width="4"/><path d="M-16,140 v40 M16,140 v40" stroke="#EAF7E4" stroke-width="5" stroke-linecap="round"/><rect x="-30" y="196" width="60" height="34" rx="8" fill="#17555C" stroke="{OL}" stroke-width="4"/>'),
+ dict(nama="Laras", peran="Pekerja kantoran, 30", sifat="Kewalahan laporan & rapat. Belajar memakai AI pelan-pelan, lalu ketagihan.",
+      kulit="#F0C3A0", baju="#8C8FA6",
+      belakang=f'<path d="M-104,40 Q-112,-110 0,-112 Q112,-110 104,40 Q96,70 70,64 L-70,64 Q-96,70 -104,40z" fill="#4A2C22" stroke="{OL}" stroke-width="5"/>',
+      rambut=f'<path d="M-90,-6 Q-90,-96 0,-98 Q90,-96 90,-6 Q70,-70 10,-66 Q-20,-46 -60,-58 Q-80,-40 -90,-6z" fill="#4A2C22" stroke="{OL}" stroke-width="5"/>',
+      bajuX=f'<path d="M-22,104 L0,160 L22,104z" fill="#fff" stroke="{OL}" stroke-width="4"/><path d="M-22,104 L-40,170 M22,104 L40,170" stroke="{OL}" stroke-width="4"/><rect x="26" y="180" width="26" height="8" rx="3" fill="#B6F23E"/>'),
+ dict(nama="Pak Hendra", peran="Pemilik usaha konveksi, 52", sifat="Skeptis dan gaptek: 'AI itu buat anak muda.' Sering jadi tokoh yang diyakinkan.",
+      kulit="#D49A6A", baju="#5E7A3A",
+      rambut=f'<path d="M-92,10 Q-98,-50 -70,-66 Q-60,-30 -66,10z M92,10 Q98,-50 70,-66 Q60,-30 66,10z" fill="#7A746E" stroke="{OL}" stroke-width="5"/><path d="M-30,-84 q30,-8 60,0" stroke="#C98E60" stroke-width="5" fill="none"/>',
+      depan=f'<path d="M-34,20 q17,-12 34,0 q17,-12 34,0 q-4,14 -34,8 q-30,6 -34,-8z" fill="#5B5450" stroke="{OL}" stroke-width="3"/>',
+      bajuX=f'<path d="M-24,104 L0,140 L24,104" fill="#4C6530" stroke="{OL}" stroke-width="4"/><circle cx="0" cy="152" r="5" fill="#EAF7E4"/><circle cx="0" cy="172" r="5" fill="#EAF7E4"/>'),
+]
+
 EX = [("senang", "Senang"), ("kaget", "Kaget"), ("sedih", "Sedih / pusing")]
 
-def html():
+def html(L=None, judul="Pemeran Lakon Sketsa", sub="Mockup v1 · gaya kartun 2D vektor, kepala besar, ekspresi tegas · acuan untuk gambar AI"):
     rows = ""
-    for t in T:
-        figs = "".join(f'<div class="fig"><svg viewBox="-150 -170 300 470" width="250" height="392">{tokoh(t, e)}</svg><span>{lbl}</span></div>' for e, lbl in EX)
+    for t in (L or T):
+        figs = "".join(f'<div class="fig"><svg viewBox="-150 -170 300 470" width="250" height="392">{robot(e) if t.get('robot') else tokoh(t, e)}</svg><span>{lbl}</span></div>' for e, lbl in EX)
         rows += f'<div class="row"><div class="info"><b>{t["nama"]}</b><i>{t["peran"]}</i><p>{t["sifat"]}</p></div>{figs}</div>'
     return f"""<html><head><style>
 *{{margin:0;padding:0;box-sizing:border-box}}
@@ -104,13 +150,13 @@ h1{{font:800 46px/1.1 'Inter Display';letter-spacing:-1.5px}} h1 em{{color:#B6F2
 .info p{{font:500 19px/1.4 'Inter';color:#8FB3A3}}
 .fig{{flex:1;display:flex;flex-direction:column;align-items:center;background:#F6EEDC;border-radius:22px;padding:8px 0 12px}}
 .fig span{{font:700 16px/1 'DejaVu Sans Mono';color:#2B201A;letter-spacing:1px;text-transform:uppercase}}
-</style></head><body><h1>Pemeran Lakon Sketsa <em>nalar_</em></h1>
-<div class="sub">Mockup v1 · gaya kartun 2D vektor, kepala besar, ekspresi tegas · acuan untuk gambar AI</div>{rows}</body></html>"""
+</style></head><body><h1>{judul} <em>nalar_</em></h1>
+<div class="sub">{sub}</div>{rows}</body></html>"""
 
-async def main(out):
+async def main(out, ai=False):
     async with async_playwright() as pw:
         b = await pw.chromium.launch(); pg = await b.new_page(viewport={"width": 1400, "height": 800})
-        await pg.set_content(html()); await pg.wait_for_timeout(300)
+        await pg.set_content(html(T_AI, 'Pemeran tema AI &amp; Teknologi', 'Mockup v1 · gaya sama dengan pemeran ekonomi, bisa tampil bersama dalam satu cerita') if ai else html()); await pg.wait_for_timeout(300)
         await pg.screenshot(path=out, full_page=True); await b.close()
 
-asyncio.run(main(sys.argv[1]))
+asyncio.run(main(sys.argv[1], len(sys.argv) > 2 and sys.argv[2] == 'ai'))
