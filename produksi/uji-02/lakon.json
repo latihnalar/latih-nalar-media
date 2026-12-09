@@ -1,0 +1,73 @@
+{
+ "dur": 22.0,
+ "kick": "LAKON · <b>HUTANG</b>",
+ "labR": "<b>Raka</b>cicil HP",
+ "labN": "<b>Nadia</b>cicil oven",
+ "turns": [
+  {
+   "who": "R",
+   "t0": 0.0,
+   "t1": 4.96,
+   "text": "Nad, aku baru cicil HP 10 juta. Cuma 500 ribu sebulan!",
+   "mood": "excited"
+  },
+  {
+   "who": "N",
+   "t0": 4.96,
+   "t1": 8.24,
+   "text": "Aku juga ngutang 10 juta. Buat beli oven.",
+   "mood": ""
+  },
+  {
+   "who": "R",
+   "t0": 8.24,
+   "t1": 10.08,
+   "text": "Oven? Buat apa?",
+   "mood": ""
+  },
+  {
+   "who": "N",
+   "t0": 10.08,
+   "t1": 15.04,
+   "text": "Jualan kue. Cicilanku dibayar pembeliku. Cicilanmu dibayar siapa?",
+   "mood": "happy"
+  },
+  {
+   "who": "R",
+   "t0": 15.04,
+   "t1": 17.28,
+   "text": "...gajiku.",
+   "mood": "sad"
+  }
+ ],
+ "props": [
+  {
+   "id": "p1",
+   "at": 1.0,
+   "style": "left:90px;top:850px;background:rgba(255,107,87,.15);color:#FF6B57;border:3px solid #FF6B57",
+   "html": "HP · Rp10 jt"
+  },
+  {
+   "id": "p2",
+   "at": 6.2,
+   "style": "left:560px;top:850px;background:rgba(182,242,62,.12);color:#B6F23E;border:3px solid #B6F23E",
+   "html": "OVEN · Rp10 jt"
+  },
+  {
+   "id": "p3",
+   "at": 11.6,
+   "style": "left:560px;top:930px;background:#B6F23E;color:#0F2A22",
+   "html": "PEMBELI → CICILAN"
+  },
+  {
+   "id": "p4",
+   "at": 15.6,
+   "style": "left:90px;top:930px;background:#FF6B57;color:#0F2A22",
+   "html": "GAJI → CICILAN"
+  }
+ ],
+ "end": {
+  "t0": 17.7,
+  "html": "<div class=\"kick el\" data-at=\"17.8\">PELAJARANNYA</div>\n<div class=\"big el\" data-at=\"18.0\">Hutang baik <span class=\"l\">membayar dirinya sendiri.</span></div>\n<div class=\"mid el\" data-at=\"19.3\">Hutang buruk dibayar <span class=\"c\">gajimu.</span></div>\n<div class=\"el\" data-at=\"20.4\"><span class=\"cta\">Kirim ke temanmu yang mau nyicil</span></div>"
+ }
+}
