@@ -1,0 +1,12 @@
+{
+ "id": "uji-04-inflasi",
+ "kick": "EKONOMI <b>· Pribadi</b>",
+ "slides": [
+  "<div class='h xl'>Uang di lemari tidak berkurang. <span class='c'>Tapi menyusut.</span></div><div class='p' style='margin-top:40px'>Angkanya tetap <b>Rp1 juta</b>. Yang diam-diam berubah adalah apa yang bisa dibelinya.</div><div class='swipe'>GESER →</div>",
+  "<div class='badge'>INFLASI</div><div class='h' style='margin-top:30px'>Inflasi = harga barang <span class='l'>naik <span style=\"white-space:nowrap\">pelan-pelan.</span></span></div><div class='p' style='margin-top:28px'>Barang yang sama, tahun depan harganya sedikit lebih mahal. Pelan, tapi <b>terus-menerus</b>.</div>",
+  "<div class='badge'>HITUNGANNYA</div><div class='h' style='margin-top:30px'>Inflasi <span class='l'>3% per tahun</span>, selama 5 tahun.</div><div class='p' style='margin-top:28px'>Setelah 5 tahun, <b>Rp1 juta</b> setara daya beli sekitar <b>Rp860 ribu</b> hari ini.</div>",
+  "<div class='badge'>YANG HILANG</div><div class='h' style='margin-top:30px'>Bukan angkanya, <span class='c'>tapi daya belinya.</span></div><div class='p' style='margin-top:28px'>Uangnya masih utuh di lemari. Yang berkurang adalah <b>barang yang bisa kamu bawa pulang</b> dengannya.</div>",
+  "<div class='badge'>PERTANYAAN UNTUKMU</div><div class='h' style='margin-top:30px'>Uang yang tidak dipakai, sudah ditaruh di tempat yang <span class='l'>tumbuh minimal setara inflasi?</span></div>",
+  "<div class='h'>Simpan, lalu <span class='l'>kirim ke teman</span> yang masih nabung di lemari.</div><div class='p' style='margin-top:36px'>Ikuti @latih_nalar untuk konsep ekonomi, AI, dan buku yang kepakai di hidup sehari-hari.</div><div class='disc'>Konten edukasi, bukan nasihat keuangan pribadi.</div>"
+ ]
+}

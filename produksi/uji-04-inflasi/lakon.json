@@ -1,0 +1,23 @@
+{
+ "dur": 27.5,
+ "kick": "LAKON · <b>INFLASI</b>",
+ "labR": "<b>Raka</b>nabung di lemari",
+ "labN": "<b>Nadia</b>paham inflasi",
+ "turns": [
+  {"who": "R", "t0": 0.0, "t1": 4.64, "text": "Aku simpan sejuta di lemari. Aman, nggak pernah berkurang!", "mood": "excited"},
+  {"who": "N", "t0": 4.64, "t1": 9.44, "text": "Angkanya memang nggak berkurang. Tapi harga barang naik terus.", "mood": ""},
+  {"who": "R", "t0": 9.44, "t1": 10.48, "text": "Maksudnya?", "mood": ""},
+  {"who": "N", "t0": 10.48, "t1": 19.2, "text": "Kalau inflasi tiga persen setahun, lima tahun lagi sejutamu cuma bisa beli barang seharga sekitar 860 ribu hari ini.", "mood": ""},
+  {"who": "R", "t0": 19.2, "t1": 22.44, "text": "Jadi uangku menyusut diam-diam?", "mood": "sad"}
+ ],
+ "props": [
+  {"id": "p1", "at": 1.2, "style": "left:90px;top:850px;background:rgba(234,247,228,.08);color:#EAF7E4;border:3px solid rgba(234,247,228,.5)", "html": "LEMARI · Rp1 jt"},
+  {"id": "p2", "at": 6.6, "style": "left:560px;top:850px;background:rgba(255,107,87,.15);color:#FF6B57;border:3px solid #FF6B57", "html": "HARGA ↑ TERUS"},
+  {"id": "p3", "at": 11.2, "style": "left:560px;top:930px;background:rgba(182,242,62,.12);color:#B6F23E;border:3px solid #B6F23E", "html": "3%/THN × 5 THN"},
+  {"id": "p4", "at": 16.0, "style": "left:90px;top:930px;background:#FF6B57;color:#0F2A22", "html": "≈ Rp860 rb"}
+ ],
+ "end": {
+  "t0": 22.9,
+  "html": "<div class=\"kick el\" data-at=\"23.0\">PELAJARANNYA</div>\n<div class=\"big el\" data-at=\"23.2\">Inflasi tidak mengambil <span class=\"l\">uangmu.</span></div>\n<div class=\"mid el\" data-at=\"24.4\">Ia mengambil <span class=\"c\">daya belinya.</span></div>\n<div class=\"el\" data-at=\"25.5\"><span class=\"cta\">Simpan, lalu kirim ke teman yang masih nabung di lemari</span></div>"
+ }
+}
