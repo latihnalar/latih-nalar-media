@@ -1,0 +1,41 @@
+{
+ "dur": 57.6,
+ "words": "0.02 Dua 0.24 orang 0.66 sama-sama 1.26 berutang 1.84 50 2.28-2.98 juta. 3.22 Satu 3.64 makin 3.94 kaya, 4.56 satu 5.10 makin 5.46-6.12 terjepit. 6.36 Bedanya 6.86 bukan 7.30 di 7.50 jumlahnya, 8.08 tapi 8.84 di 9.14 untuk 9.36 apa 9.84 uang 10.12 itu 10.34-10.94 dipakai. 11.34 Hutang 11.68 baik 12.04 membeli 12.52 sesuatu 13.00 yang 13.28 menghasilkan 13.80 uang 14.24 atau 14.82 menaikkan 15.42-16.16 penghasilanmu. 16.42 Misalnya 16.96 modal 17.42 usaha 17.78 yang 17.98 sudah 18.20 dihitung, 19.10-19.38 alat 19.38 kerja, 20.02 atau 20.50 kursus 21.08 yang 21.30 benar-benar 22.06 menaikkan 22.52-23.10 gajimu. 23.48 Hutang 23.84 buruk 24.30 membeli 24.78 sesuatu 25.30 yang 25.56 nilainya 25.96 turun 26.46 begitu 26.78 dibawa 27.10-27.66 pulang. 27.78 Ponsel 28.14 terbaru 28.60 dari 28.84 paylater, 29.84 liburan 30.32 dari 30.56 kartu 30.86 kredit, 31.58 gaya 31.82 hidup 32.28 yang 32.44-33.14 dicicil. 33.42 Ada 33.66 satu 33.94 tes 34.14-34.94 sederhana. 35.08 Sebelum 35.44 berutang, 36.22 tanya 36.48 dirimu, 37.06 apakah 37.68 barang 38.00-38.32 ini 38.32 akan 38.66 membayar 39.16 cicilannya 39.64-40.06 sendiri? 40.46 Kalau 40.68 jawabannya 41.26 tidak, 42.02 cicilan 42.36 itu 42.72 dibayar 43.40 dari 43.64 gajimu 44.16 bulan 44.40-44.92 depan. 45.20 Hutang 45.56 itu 45.92-46.70 alat. 46.84 Di 47.02 tangan 47.28 yang 47.40 berhitung, 48.30 ia 48.56-49.34 mempercepat. 49.42 Di 49.64 tangan 49.94 yang 50.06 tidak 50.38 berhitung, 51.42 ia 51.70-52.44 menjerat. 52.62 Simpan 53.02 video 53.28 ini, 53.82 dan 54.16 cek 54.38 lagi 54.72 sebelum 55.30 kamu 55.64 menekan 56.08-56.46 tombol 56.46-57.38 cicil.",
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6.3,
+   "html": "<div class=\"kick el\" data-at=\"0\">SAMA-SAMA BERUTANG</div>\n<div class=\"big el\" data-at=\"0.2\">Rp<span class=\"l\">50</span> juta</div>\n<div class=\"row\"><div class=\"who up el\" data-at=\"3.2\"><div class=\"n\">ORANG A</div><div class=\"a l\">↑</div><div class=\"v\">Makin kaya</div></div>\n<div class=\"who dn el\" data-at=\"4.6\"><div class=\"n\">ORANG B</div><div class=\"a c\">↓</div><div class=\"v\">Makin terjepit</div></div></div>"
+  },
+  {
+   "t0": 6.3,
+   "t1": 11.3,
+   "html": "<div class=\"mid m el\" data-at=\"6.3\">Bedanya bukan di jumlahnya,</div>\n<div class=\"big el\" data-at=\"8.0\">tapi <span class=\"l\">untuk apa</span> uangnya dipakai.</div>"
+  },
+  {
+   "t0": 11.3,
+   "t1": 23.4,
+   "html": "<div class=\"el\" data-at=\"11.3\"><span class=\"tag ok\">HUTANG BAIK</span></div>\n<div class=\"mid el\" data-at=\"12.0\">Membeli sesuatu yang <span class=\"l\">menghasilkan uang</span></div>\n<div class=\"item el\" data-at=\"16.9\"><span class=\"d\" style=\"background:#B6F23E\"></span>Modal usaha yang dihitung</div>\n<div class=\"item el\" data-at=\"19.1\"><span class=\"d\" style=\"background:#B6F23E\"></span>Alat kerja</div>\n<div class=\"item el\" data-at=\"20.5\"><span class=\"d\" style=\"background:#B6F23E\"></span>Kursus yang menaikkan gaji</div>"
+  },
+  {
+   "t0": 23.4,
+   "t1": 33.4,
+   "html": "<div class=\"el\" data-at=\"23.4\"><span class=\"tag bad\">HUTANG BURUK</span></div>\n<div class=\"mid el\" data-at=\"24.3\">Nilainya <span class=\"c\">turun</span> begitu dibawa pulang</div>\n<div class=\"item el\" data-at=\"27.8\"><span class=\"d\" style=\"background:#FF6B57\"></span>Ponsel baru dari paylater</div>\n<div class=\"item el\" data-at=\"29.8\"><span class=\"d\" style=\"background:#FF6B57\"></span>Liburan pakai kartu kredit</div>\n<div class=\"item el\" data-at=\"31.6\"><span class=\"d\" style=\"background:#FF6B57\"></span>Gaya hidup yang dicicil</div>"
+  },
+  {
+   "t0": 33.4,
+   "t1": 45.2,
+   "html": "<div class=\"kick el\" data-at=\"33.4\">TES <b>1 PERTANYAAN</b></div>\n<div class=\"q el\" data-at=\"35.0\">Apakah barang ini akan <span class=\"l\">membayar cicilannya sendiri?</span></div>\n<div class=\"mid el\" data-at=\"40.4\">Kalau tidak, cicilannya dibayar <span class=\"c\">gajimu bulan depan.</span></div>"
+  },
+  {
+   "t0": 45.2,
+   "t1": 52.6,
+   "html": "<div class=\"big el\" data-at=\"45.2\">Hutang itu <span class=\"l\">alat.</span></div>\n<div class=\"item el\" data-at=\"46.8\"><span class=\"d\" style=\"background:#B6F23E\"></span>Dihitung → <span class=\"l\">&nbsp;mempercepat</span></div>\n<div class=\"item el\" data-at=\"49.4\"><span class=\"d\" style=\"background:#FF6B57\"></span>Tidak dihitung → <span class=\"c\">&nbsp;menjerat</span></div>"
+  },
+  {
+   "t0": 52.6,
+   "t1": 57.6,
+   "html": "<div class=\"el\" data-at=\"52.6\"><span class=\"cta\">Simpan video ini</span></div>\n<div class=\"mid el\" data-at=\"53.8\">Cek lagi sebelum kamu tekan <span class=\"l\">tombol cicil.</span></div>"
+  }
+ ]
+}
