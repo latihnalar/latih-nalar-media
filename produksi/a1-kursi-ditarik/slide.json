@@ -1,0 +1,12 @@
+{
+ "id": "a1-kursi-ditarik",
+ "kick": "AI &amp; TEKNOLOGI <b>· Resep</b>",
+ "slides": [
+  "<div class='h xl'>Rekap pesanan <span class='c'>3 jam</span> → <span class='l'>beberapa menit.</span></div><div class='p' style='margin-top:40px'>Cara memberi tugas rutin ke <b>Gemini Tasks</b>, dari Gmail ke Google Sheets.</div><div class='swipe'>GESER →</div>",
+  "<div class='badge'>CHAT VS TASKS</div><div class='h' style='margin-top:30px'>Chat: kamu <span class='c'>bertanya.</span><br>Tasks: kamu <span class='l'>memberi tugas.</span></div><div class='p' style='margin-top:28px'>Tasks bekerja di latar belakang, bisa berulang terjadwal, lewat Gmail, Sheets, Docs, Drive, dan web.</div>",
+  "<div class='badge'>LANGKAH 1–2</div><div class='h' style='margin-top:30px'>Buka Gemini, lalu geser dari <span class='l'>Chat ke Tasks.</span></div><div class='p' style='margin-top:28px'>Pastikan <b>Gmail</b> dan <b>Google Sheets</b> sudah tersambung di aplikasi terhubung.</div>",
+  "<div class='badge'>LANGKAH 3: TULIS TUGASNYA</div><div class='h' style='margin-top:30px;font-size:62px;line-height:1.15'>“Setiap jam 15.00, ambil pesanan baru dari email, masukkan ke sheet <span class='l'>Rekap Pesanan</span>, dan buatkan ringkasan untuk atasan.”</div><div class='p' style='margin-top:28px'>Sebut <b>kapan</b>, <b>ambil dari mana</b>, <b>taruh di mana</b>, dan <b>hasil akhirnya</b>.</div>",
+  "<div class='badge'>LANGKAH 4</div><div class='h' style='margin-top:30px'>Cek hasilnya <span class='l'>sebelum dikirim.</span></div><div class='p' style='margin-top:28px'>Akun gratis punya batas pemakaian. Data penting tetap kamu periksa sendiri. <b>AI mengerjakan, kamu memutuskan.</b></div>",
+  "<div class='h'>Kerjaan apa di kantormu yang mau kamu <span class='l'>serahkan ke AI?</span></div><div class='p' style='margin-top:36px'>Simpan, lalu kirim ke rekan yang sering lembur. Ikuti @latih_nalar untuk ekonomi, AI, dan buku yang kepakai sehari-hari.</div><div class='disc'>Fitur dan ketersediaan bisa berbeda per akun dan negara.</div>"
+ ]
+}
